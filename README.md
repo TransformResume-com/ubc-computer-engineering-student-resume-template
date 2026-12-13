@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ubc-computer-engineering-student-resume-template?ref=github)
 
-![UBC Computer Engineering Student Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c4d-236f-702e-b01f-d4a40aac7561/1797145837366.webp)
+![UBC Computer Engineering Student Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c4d-236f-702e-b01f-d4a40aac7561/1797147609815.webp)
 
 [Download the sample PDF](ubc-computer-engineering-student-resume-template.pdf)
 
