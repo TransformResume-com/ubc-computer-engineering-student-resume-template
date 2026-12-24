@@ -10,6 +10,14 @@
 
 A one-page resume for computer engineering and software students applying for internships and co-op roles. Technical skills come first, followed by education, relevant experience, projects and awards, with bold roles, dates at the right edge and short achievement bullets.
 
+## Who this is for
+
+Students and graduates of UBC Computer Engineering Student (UBC) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UBC Computer Engineering Student resume template, UBC Computer Engineering Student resume, UBC Computer Engineering Student CV, UBC resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
